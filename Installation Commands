@@ -1,0 +1,6 @@
+pip install numpy matplotlib scikit-learn tensorflow
+
+If pip isn't recognized on Windows, 
+use 
+
+python -m pip install numpy matplotlib scikit-learn tensorflow
