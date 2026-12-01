@@ -1,0 +1,16 @@
+Write comprehensive textbook-style notes on Multilayer Perceptron (MLP) covering:
+
+1. Architecture : Input layer, hidden layers, output layer. How information flows forward.
+2. Activation Functions : Why non-linear activation is necessary. Compare ReLU, Sigmoid, Tanh.
+3. Forward Propagation : Mathematical formulation. Weighted sum -> activation -> output.
+4. Loss Functions : MSE for regression, cross-entropy for classification.
+5. Backpropagation : Chain rule of calculus. Computing gradients for each weight.
+6. Weight Updates : Gradient Descent. Learning rate. Update rule: w = w - lr * dL/dw.
+7. Vanishing/Exploding Gradients : Causes and solutions (ReLU, Batch Normalization, proper initialization).
+8. Regularization : L1/L2, Dropout, Early Stopping.
+9. Hyperparameters : Number of layers, neurons per layer, learning rate, batch size, epochs.
+10. Practical Considerations : Data scaling, train/test split, monitoring overfitting.
+11. Universal Approximation Theorem : MLP with one hidden layer can approximate any continuous function.
+
+Include mathematical formulas, diagrams described in text, and a comparison table of activation functions. 
+Target audience : undergraduate CS students.

@@ -1,0 +1,25 @@
+Please summarize the following research paper in a structured format:
+Paper Title: Sequence to Sequence Learning with Neural Networks.
+Authors: Ilya Sutskever, Oriol Vinyals, Quoc V. Le
+
+Please provide:
+1. Problem Statement: What problem does this paper address? Why is it important?
+2. Related Work: How does this work build on or differ from previous approaches?
+3. Proposed Method: Detailed explanation of the approach/model/algorithm. 
+  - Architecture (if neural network): layers, activations, loss function 
+  - Training details: dataset, optimizer, hyperparameters
+  - Key innovations
+4. Experiments:
+  - Datasets used and their sizes
+  - Evaluation metrics
+  - Baseline comparisons
+  - Main results (with numbers)
+5. Ablation Studies: What components were tested independently?
+6.Limitations: What does the paper acknowledge as limitations?
+7. Key Takeaways : 3-5 bullet points summarizing the most important contributions.
+8. My Assessment:
+  - Strengths of the paper
+  - Weaknesses or questions not addressed
+  - Potential follow-up work
+
+Format the summary in clear sections with bullet points for readability.
